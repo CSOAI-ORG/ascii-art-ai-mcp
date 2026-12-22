@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "ascii-art-ai-mcp"
-version = "1.0.10"
+version = "1.0.11"
 readme = "README.md"
 description = "AI-powered ascii art ai MCP server for agents. Supports text to ascii, generate box, table formatter. By MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,6 +25,7 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
+ascii-art-ai-mcp = "server:main"
 ascii_art_ai_mcp = "server:main"
 
 [tool.pytest.ini_options]
