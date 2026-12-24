@@ -5,7 +5,7 @@ ASCII art generation and formatting tools powered by MEOK AI Labs.
 
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import time
 from collections import defaultdict
